@@ -30,7 +30,12 @@ public class ApplicationsController : Controller
     [HttpPost]
     public async Task<IActionResult> Create(ApplicationViewModel model)
     {
-        await _httpClient.PostAsJsonAsync("api/applications", model);
+        var response = await _httpClient.PostAsJsonAsync("api/applications", model);
+        if (!response.IsSuccessStatusCode)
+        {
+            var error = await response.Content.ReadAsStringAsync();
+            return Content($"Fel: {response.StatusCode} - {error}");
+        }
         return RedirectToAction(nameof(Index));
     }
 

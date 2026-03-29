@@ -1,0 +1,23 @@
+[1mdiff --git a/Medarbetarportal.sln b/Medarbetarportal.sln[m
+[1mindex 94a82f1..9d37e9e 100644[m
+[1m--- a/Medarbetarportal.sln[m
+[1m+++ b/Medarbetarportal.sln[m
+[36m@@ -2,6 +2,8 @@[m
+ Microsoft Visual Studio Solution File, Format Version 12.00[m
+ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserApi", "UserApi\UserApi.csproj", "{212B44B7-A9F3-45D3-9816-38CE0036E1D4}"[m
+ EndProject[m
+[32m+[m[32mProject("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationsApi", "ApplicationsApi\ApplicationsApi.csproj", "{541ADFB6-EB9E-499A-A200-3693A97FA453}"[m
+[32m+[m[32mEndProject[m
+ Global[m
+ 	GlobalSection(SolutionConfigurationPlatforms) = preSolution[m
+ 		Debug|Any CPU = Debug|Any CPU[m
+[36m@@ -12,5 +14,9 @@[m [mGlobal[m
+ 		{212B44B7-A9F3-45D3-9816-38CE0036E1D4}.Debug|Any CPU.Build.0 = Debug|Any CPU[m
+ 		{212B44B7-A9F3-45D3-9816-38CE0036E1D4}.Release|Any CPU.ActiveCfg = Release|Any CPU[m
+ 		{212B44B7-A9F3-45D3-9816-38CE0036E1D4}.Release|Any CPU.Build.0 = Release|Any CPU[m
+[32m+[m		[32m{541ADFB6-EB9E-499A-A200-3693A97FA453}.Debug|Any CPU.ActiveCfg = Debug|Any CPU[m
+[32m+[m		[32m{541ADFB6-EB9E-499A-A200-3693A97FA453}.Debug|Any CPU.Build.0 = Debug|Any CPU[m
+[32m+[m		[32m{541ADFB6-EB9E-499A-A200-3693A97FA453}.Release|Any CPU.ActiveCfg = Release|Any CPU[m
+[32m+[m		[32m{541ADFB6-EB9E-499A-A200-3693A97FA453}.Release|Any CPU.Build.0 = Release|Any CPU[m
+ 	EndGlobalSection[m
+ EndGlobal[m

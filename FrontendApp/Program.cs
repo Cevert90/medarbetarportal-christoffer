@@ -4,7 +4,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 builder.Services.AddHttpClient("ApplicationsApi", client =>
 {
-    client.BaseAddress = new Uri("https://medarbetarportal-applicationsapi-ewfceye9cncmcnb3.polandcentral-01.azurewebsites.net/");
+    client.BaseAddress = new Uri("https://applications-api-christoffer-c4g5d2gse9a5eudh.norwayeast-01.azurewebsites.net/");
 });
 
 var app = builder.Build();
